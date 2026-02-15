@@ -1,0 +1,44 @@
+protocols:
+  uniswap_v3:
+    name: Uniswap V3
+    chains:
+      ethereum:
+        router: "0xE592427A0AEce92De3Edee1F18E0157C05861564"
+        quoter_v2: "0x61fFE014bA17989E743c5F6cB21bF9697530B21e"
+        factory: "0x1F98431c8aD98523631AE4a59f267346ea31F984"
+        position_manager: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88"
+      base:
+        router: "0x2626664c2603336E57B271c5C0b26F421741e481"
+        quoter_v2: "0x3d4e44Eb1374240CE5F1B871ab261CD16335B76a"
+        factory: "0x33128a8fC17869897dcE68Ed026d694621f6FDfD"
+        position_manager: "0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1"
+      arbitrum:
+        router: "0xE592427A0AEce92De3Edee1F18E0157C05861564"
+        quoter_v2: "0x61fFE014bA17989E743c5F6cB21bF9697530B21e"
+        factory: "0x1F98431c8aD98523631AE4a59f267346ea31F984"
+        position_manager: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88"
+      polygon:
+        router: "0xE592427A0AEce92De3Edee1F18E0157C05861564"
+        quoter_v2: "0x61fFE014bA17989E743c5F6cB21bF9697530B21e"
+        factory: "0x1F98431c8aD98523631AE4a59f267346ea31F984"
+        position_manager: "0xC36442b4a4522E871399CD717aBDD847Ab11FE88"
+
+  aave_v3:
+    name: Aave V3
+    chains:
+      ethereum:
+        pool: "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2"
+        pool_data_provider: "0x7B4EB56E7CD4b454BA8ff71E4518426c84552DC"
+        oracle: "0x54586bE62E3c3580375aE3723C145253060Ca0C2"
+      base:
+        pool: "0xA238Dd80C259a72e81d7e4664a9801593F98d1c5"
+        pool_data_provider: "0x2d8A3C5677189723C4cB8873CfC9C8976FDF38Ac"
+        oracle: "0x2Cc0Fc26eD4563A5ce5e8bdcfe1A2878676Ae156"
+      arbitrum:
+        pool: "0x794a61358D6845594F94dc1DB02A252b5b4814aD"
+        pool_data_provider: "0x69FA688f1Dc47d4B5d8029D5a35FB7a548310654"
+        oracle: "0xb56c2F0B653B2e0b10C9b928C8580Ac5Df02C7C7"
+      polygon:
+        pool: "0x794a61358D6845594F94dc1DB02A252b5b4814aD"
+        pool_data_provider: "0x69FA688f1Dc47d4B5d8029D5a35FB7a548310654"
+        oracle: "0xb023e699F5a33916Ea823A16485e259257cA8Bd1"
